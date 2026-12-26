@@ -1,0 +1,29 @@
+# Web API & Config
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+pydantic-settings==2.10.1
+python-dotenv==1.1.1
+
+# Agentic Workflow & LLM
+langgraph==1.1.10
+langchain-core==1.6.1
+langchain-groq
+langchain-tavily==0.2.18
+langchain-text-splitters==1.1.2
+
+# Database (PostgreSQL + pgvector)
+psycopg[binary]
+psycopg-pool
+pgvector
+
+# Local Embeddings (384-dim all-MiniLM-L6-v2)
+sentence-transformers
+
+# Document Ingestion
+pypdf==6.16.2
+python-docx==1.2.0
+
+# Testing & Evals
+pytest
+httpx
